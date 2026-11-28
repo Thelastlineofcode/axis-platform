@@ -22,6 +22,20 @@ export default {
         serif: ['Georgia', 'Cambria', 'Times New Roman', 'serif'],
         mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
       },
+      // Custom color theme for @tailwindcss/typography: enables the
+      // `prose-gold` class used in PostLayout (brand-gold accents).
+      // Body/headings stay governed by `prose-invert`.
+      typography: {
+        gold: {
+          css: {
+            '--tw-prose-links': '#c9a84c',
+            '--tw-prose-bullets': '#c9a84c',
+            '--tw-prose-counters': '#c9a84c',
+            '--tw-prose-quote-borders': '#c9a84c',
+            '--tw-prose-hr': '#c9a84c',
+          },
+        },
+      },
     },
   },
   plugins: [typography],
