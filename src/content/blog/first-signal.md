@@ -1,8 +1,6 @@
 ---
 title: The First Signal Is Not the Prediction
-DESCRIPTION: noop
-
-description: The point of AXIS is not to predict your life. It is to help you read the moment more clearly by connecting the sky to the patterns already unfolding around you.
+description: The point of AstroloG is not to predict your life. It is to help you read the moment more clearly by connecting the sky to the patterns already unfolding around you.
 publishedAt: 2026-04-30T00:00:00Z
 pillar: MUNDANE_MYSTIC
 isPaid: false
@@ -18,7 +16,7 @@ tags:
 Most people do not come to astrology because they want more symbolism.
 They come because something feels off, the news feels surreal, and ordinary language stops being enough.
 
-AXIS exists for that moment.
+AstroloG exists for that moment.
 
 We use the sky as a lens, not as a performance. That means we are less interested in vague prediction and more interested in pattern recognition. What is tightening? What is dissolving? What is repeating in public life, money, culture, and personal decision-making?
 
