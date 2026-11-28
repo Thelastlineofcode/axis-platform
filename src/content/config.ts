@@ -10,7 +10,7 @@ const blog = defineCollection({
     updatedAt: z.coerce.date().optional(),
     planet: z.string().optional(),
     nakshatra: z.string().optional(),
-    pillar: z.enum(['MUNDANE_MYSTIC', 'THE_AXIS', 'TIMING_REPORT']),
+    pillar: z.enum(['MUNDANE_MYSTIC', 'THE_BLOOD_REMEMBERS', 'THE_AXIS', 'TIMING_REPORT']),
     isPaid: z.boolean().default(false),
     draft: z.boolean().default(false),
     tags: z.array(z.string()).default([]),
