@@ -7,7 +7,7 @@ interface Props {
   publishedAt: Date;
   planet?: string;
   nakshatra?: string;
-  pillar: 'MUNDANE_MYSTIC' | 'THE_AXIS' | 'TIMING_REPORT';
+  pillar: 'MUNDANE_MYSTIC' | 'THE_BLOOD_REMEMBERS' | 'THE_AXIS' | 'TIMING_REPORT';
   isPaid?: boolean;
 }
 
@@ -15,12 +15,13 @@ const { title, description, publishedAt, planet, nakshatra, pillar, isPaid } = A
 
 const pillarLabel = {
   MUNDANE_MYSTIC: 'Mundane Mystic',
+  THE_BLOOD_REMEMBERS: 'The Blood Remembers',
   THE_AXIS: 'The Axis',
   TIMING_REPORT: 'Timing Report',
 }[pillar];
 ---
 
-<BaseLayout title={`${title} — AXIS`} description={description}>
+<BaseLayout title={`${title} — AstroloG`} description={description}>
   <article class="max-w-3xl mx-auto px-6 py-20">
     <header class="mb-12">
       <div class="flex gap-3 mb-4 items-center">
